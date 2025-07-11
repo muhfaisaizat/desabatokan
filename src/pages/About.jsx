@@ -46,7 +46,7 @@ const About = () => {
                 <div className="flex flex-wrap -mx-4 -my-8 justify-center">
                     <div className="h-full grid justify-center items-center text-center gap-4">
                         <p className="text-4xl font-semibold"><span className="text-[#205BEC]">ー</span> Education & Work</p>
-                        <h1 className="text-[#205BEC] text-7xl font-semibold italic"><span className="text-black not-italic">My </span>Education <span className="text-black not-italic">& </span>Work Experience</h1>
+                        <h1 className="text-[#205BEC] text-5xl sm:text-7xl font-semibold italic"><span className="text-black not-italic">My </span>Education <span className="text-black not-italic">& </span>Work Experience</h1>
                     </div>
                 </div>
             </div>
