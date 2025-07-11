@@ -112,7 +112,7 @@ const Portofolio = () => {
                                             </div>
                                             <div className="flex gap-3 w-full mt-4">
                                                 {/* <a className="flex-none text-[1rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1  text-gray-500 border border-[#205BEC] px-2 " href="https://predictiontomat.onrender.com/"><span className="w-8 h-8 rounded-full  text-white text-sm flex items-center justify-center"><CgLivePhoto color="#205BEC" /></span> Live Demo</a> */}
-                                                {/* <a className="flex-none text-[1rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1  text-gray-500 border border-[#205BEC] pr-2 " href="https://github.com/muhfaisaizat/SVR-tomato-price-prediction"><span className="w-8 h-8 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><FaGithub /></span>Github</a> */}
+                                                <a className="flex-none text-[1rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1  text-gray-500 border border-[#205BEC] pr-2 " href="https://github.com/codespace-id/sirqu"><span className="w-8 h-8 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><FaGithub /></span>Github</a>
                                             </div>
                                         </div>
                                     </div>
