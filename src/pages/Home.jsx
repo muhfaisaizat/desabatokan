@@ -38,8 +38,8 @@ const Home = () => {
               <img src={Bg} alt="bg" className="w-[70%] h-full" />
               <img src={Foto1} alt="foto" className="w-[50%] h-full absolute top-0 left-[25%]" />
               <div className="absolute top-[70%] mx-auto bg-white p-2 rounded-full flex gap-2">
-                <a className="sm:order-1 flex-none text-[2rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1 bg-black py-2 px-3 text-white" href="#Portfolio"> Portfolio <span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><FaArrowRight size={14} /></span></a>
-                <a className="sm:order-1 flex-none text-[2rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center border px-8" href="https://mail.google.com/mail/?view=cm&fs=1&to=muhfaisaizat@gmail.com" target="_blank" rel="noopener noreferrer">Hire Me</a>
+                <a className="sm:order-1 flex-none text-2xl sm:text-[2rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1 bg-black py-2 px-3 text-white" href="#Portfolio"> Portfolio <span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><FaArrowRight size={14} /></span></a>
+                <a className="hidden sm:flex sm:order-1 flex-none text-[2rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80  items-center border px-8" href="https://mail.google.com/mail/?view=cm&fs=1&to=muhfaisaizat@gmail.com" target="_blank" rel="noopener noreferrer">Hire Me</a>
               </div>
             </div>
           </div>

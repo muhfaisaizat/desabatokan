@@ -18,9 +18,27 @@ const About = () => {
                         <h1 className="text-[#205BEC] text-6xl font-semibold italic"><span className="text-black not-italic">Who is </span>Muhamad Fais Aizat ?</h1>
                     </div>
                     <p className="text-2xl text-gray-500 my-5">I am a Fullstack Web Developer with a strong passion for code and technology. Ever since I started programming, I’ve enjoyed solving problems and building digital solutions — from designing responsive front-end interfaces to developing robust back-end systems. Writing code is not just a job, it's a passion that drives me to keep learning and growing every day. I’m always excited to explore new tools, frameworks, and challenges in the world of web development.In addition to my technical skills, I possess strong interpersonal skills, including: Adaptability, Problem-Solving, Communication, Teamwork, and Critical Thinking — all of which support my ability to collaborate and thrive in dynamic work environments</p>
-                    <div className="p-2 flex gap-2">
-                        <a className="flex-none text-[1rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1 py-2 px-3 text-gray-500 bg-white shadow-lg" href="https://api.whatsapp.com/send/?phone=6282245886429&text&type=phone_number&app_absent=0"><span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><BsFillTelephoneFill /></span> +62822-4588-6429</a>
-                        <a className="flex-none text-[1rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1 py-2 px-3 text-gray-500 bg-white shadow-lg" href="https://mail.google.com/mail/?view=cm&fs=1&to=muhfaisaizat@gmail.com" target="_blank" rel="noopener noreferrer"><span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><MdEmail /></span>muhfaisaizat@gmail.com</a>
+                    <div className="p-2 flex flex-col sm:flex-row gap-2">
+                        <a
+                            className="flex text-[1rem] font-semibold focus:outline-hidden rounded-full hover:opacity-80 items-center gap-2 py-2 px-3 text-gray-500 bg-white shadow-lg"
+                            href="https://api.whatsapp.com/send/?phone=6282245886429&text&type=phone_number&app_absent=0"
+                        >
+                            <span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center">
+                                <BsFillTelephoneFill />
+                            </span>
+                            +62822-4588-6429
+                        </a>
+                        <a
+                            className="flex text-[1rem] font-semibold focus:outline-hidden rounded-full hover:opacity-80 items-center gap-2 py-2 px-3 text-gray-500 bg-white shadow-lg"
+                            href="https://mail.google.com/mail/?view=cm&fs=1&to=muhfaisaizat@gmail.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center">
+                                <MdEmail />
+                            </span>
+                            muhfaisaizat@gmail.com
+                        </a>
                     </div>
                 </div>
             </div>
