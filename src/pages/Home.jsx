@@ -13,7 +13,7 @@ import { FaArrowRight } from "react-icons/fa6";
 
 
 const Home = () => {
-
+  
   return (
     <section id="Home">
       <div className="container px-5 pt-44 mx-auto w-full">
@@ -37,26 +37,10 @@ const Home = () => {
             <div className="h-full relative w-fit flex items-center justify-center">
               <img src={Bg} alt="bg" className="w-[70%] h-full" />
               <img src={Foto1} alt="foto" className="w-[50%] h-full absolute top-0 left-[25%]" />
-              <div className="absolute top-[70%] left-1/2 transform -translate-x-1/2 bg-white p-2 rounded-full flex flex-col sm:flex-row gap-2 items-center">
-                <a
-                  className="order-1 flex-none text-base sm:text-xl md:text-2xl font-semibold rounded-full hover:opacity-80 transition-all flex items-center gap-2 bg-black py-2 px-4 sm:px-6 text-white"
-                  href="#Portfolio"
-                >
-                  Portfolio
-                  <span className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#205BEC] text-white text-xs sm:text-sm flex items-center justify-center">
-                    <FaArrowRight size={12} />
-                  </span>
-                </a>
-                <a
-                  className="order-1 flex-none text-base sm:text-xl md:text-2xl font-semibold rounded-full hover:opacity-80 transition-all flex items-center border border-black py-2 px-4 sm:px-8"
-                  href="https://mail.google.com/mail/?view=cm&fs=1&to=muhfaisaizat@gmail.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Hire Me
-                </a>
+              <div className="absolute top-[70%] mx-auto bg-white p-2 rounded-full flex gap-2">
+                <a className="sm:order-1 flex-none text-[2rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center gap-1 bg-black py-2 px-3 text-white" href="#Portfolio"> Portfolio <span className="w-10 h-10 rounded-full bg-[#205BEC] text-white text-sm flex items-center justify-center"><FaArrowRight size={14} /></span></a>
+                <a className="sm:order-1 flex-none text-[2rem] font-semibold focus:outline-hidden rounded-full focus:opacity-80 flex items-center border px-8" href="https://mail.google.com/mail/?view=cm&fs=1&to=muhfaisaizat@gmail.com" target="_blank" rel="noopener noreferrer">Hire Me</a>
               </div>
-
             </div>
           </div>
           <div className=" px-4 lg:w-1/4 hidden sm:block">
@@ -118,7 +102,7 @@ const Home = () => {
           </div>
         </div>
       </div>
-
+     
     </section>
   )
 }
