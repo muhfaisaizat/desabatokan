@@ -1,7 +1,7 @@
 
 import { CgEditUnmask } from "react-icons/cg";
 const Velocity = () => {
-    const items = ['React', 'Git', 'MySQL', 'Python', 'NestJS', 'Node.js', 'ShadCN UI', 'FastAPI', 'JavaScript', 'Tailwind CSS', 'Java'];
+    const items = ['Ayem', 'Tentrem', 'Mulyo', 'lan', 'Tinoto', 'Ayem', 'Tentrem', 'Mulyo', 'lan', 'Tinoto','Ayem', 'Tentrem', 'Mulyo', 'lan', 'Tinoto'];
   return (
     <div className="w-full overflow-hidden bg-black py-4">
       <div
@@ -15,7 +15,7 @@ const Velocity = () => {
         {[...items, ...items].map((item, i) => (
           <span key={i} className="flex items-center gap-6">
             <p>{item}</p>
-            <CgEditUnmask size={18} color="#205BEC" />
+            <CgEditUnmask size={18} color="#ffd700" />
           </span>
         ))}
       </div>
